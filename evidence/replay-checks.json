@@ -1,0 +1,57 @@
+{
+  "blocked": {
+    "replayCode": 1,
+    "status": "inconclusive",
+    "output": [
+      "before matches archived waveform PASS 719"
+    ]
+  },
+  "diagnosis": {
+    "replayCode": 1,
+    "status": "diagnosis",
+    "output": [
+      "before matches archived waveform FAIL 781"
+    ]
+  },
+  "periodic": {
+    "replayCode": 0,
+    "status": "clean",
+    "output": [
+      "before matches archived waveform PASS 886",
+      "submitted matches archived waveform PASS 886",
+      "independent matches archived waveform PASS 716"
+    ]
+  },
+  "priority": {
+    "replayCode": 1,
+    "status": "diagnosis",
+    "output": [
+      "before matches archived waveform FAIL 1277"
+    ]
+  },
+  "readback": {
+    "replayCode": 0,
+    "status": "repaired",
+    "output": [
+      "before matches archived waveform FAIL 781",
+      "submitted matches archived waveform PASS 781",
+      "independent matches archived waveform PASS 674"
+    ]
+  },
+  "repair": {
+    "replayCode": 0,
+    "status": "repaired",
+    "output": [
+      "before matches archived waveform FAIL 781",
+      "submitted matches archived waveform PASS 781",
+      "independent matches archived waveform PASS 674"
+    ]
+  },
+  "wrap": {
+    "replayCode": 1,
+    "status": "diagnosis",
+    "output": [
+      "before matches archived waveform FAIL 781"
+    ]
+  }
+}

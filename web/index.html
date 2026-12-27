@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FIFO Doctor · 同步 FIFO 调试台</title><style>/*STYLE*/</style></head>
+<body>
+<header><div class="frame nav"><div class="brand"><svg width="35" height="34" viewBox="0 0 36 34" fill="none" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="8" fill="#33d7a1"/><path d="M5 21h5V11h7v10h6V11h6" stroke="#0a2b35" stroke-width="2.8" stroke-linejoin="round"/></svg> FIFO Doctor</div><span class="version">RTL LAB　/　01</span><span id="state">本机工作区</span></div></header>
+<main class="frame">
+<div class="title"><div><div class="eyebrow" id="eyebrow">SYNCHRONOUS FIFO</div><h1>同步 FIFO 调试台</h1></div><div id="actions" class="row"></div></div>
+<div id="shell">
+<aside id="setup">
+  <section class="panel">
+    <div class="bar"><h2>输入设计</h2><span class="mono muted">01</span></div>
+    <label id="drop" for="file" tabindex="0">
+      <svg width="25" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 17V4m-5 5 5-5 5 5M4 15v6h18v-6"/></svg>
+      <strong id="filename">选择或拖入源文件</strong><span>单文件 .v / .sv · 最大 65 KB</span>
+    </label><input id="file" type="file" accept=".v,.sv" hidden>
+    <div class="samples"><span>试用</span><button data-sample="skip">指针故障</button><button data-sample="queue">正常队列</button><button data-sample="head">队首直出</button><button data-sample="periodic">4633</button></div>
+    <div id="ports" hidden>
+      <div class="bar"><h2>确认接口</h2><span class="mono muted">02</span></div>
+      <div class="token" id="top"></div>
+      <details id="wiring"><summary>端口映射</summary><div id="pins" class="fields"></div></details>
+      <div class="fields">
+       <label>可用容量<input id="depth" type="number" min="2" max="256" step="1"></label>
+       <label>复位有效电平<select id="reset"><option value="low">低电平</option><option value="high">高电平</option></select></label>
+      </div>
+      <label>读取时序<select id="timing"><option value="registered">读后寄存 · 读成功后更新</option><option value="head">队首直出 · 非空时可见</option></select></label>
+      <label>满时遇到同拍读写<select id="exchange"><option value="no">只读，阻止写入</option><option value="yes">同时接受读写</option></select></label>
+      <label>运行方式<select id="mode"><option value="auto">本地 7B + 规则兜底</option><option value="fast">快速规则修复</option><option value="check">仅检查，不改代码</option></select></label>
+      <p class="note" id="modeNote"></p>
+      <button id="run" class="primary">开始调试　→</button>
+    </div>
+    <p id="error" role="alert"></p>
+    <details><summary>支持范围与使用须知</summary><p>仅用于可信的本机源码。单时钟上升沿、使能读写、高有效 full / empty，2–256 项、1–64 位。复位、容量和延迟由你确认。端口可以重命名。暂不支持跨时钟、宏、多模块或带额外输入的工程。</p><p>只尝试单处赋值修改。运行记录保存在本机 sessions 目录。仿真有超时限制，未提供运行不可信代码所需的系统隔离。</p></details>
+  </section>
+</aside>
+<div id="content" aria-live="polite"></div>
+</div>
+<footer>FIFO Doctor　·　Icarus Verilog　/　Verilator　/　Yosys　·　结果只覆盖约定的功能测试</footer>
+</main>
+<script>const REPORT=/*REPORT*/;
+/*APP*/</script></body></html>

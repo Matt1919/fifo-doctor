@@ -1,0 +1,8 @@
+{
+  "repo": "mohnish-27/RTL-to-GDS-Synchronous-FIFO-ASIC",
+  "path": "rtl/fifo_sync.v",
+  "ref": "88319d51529adafdb46b92fa2f1f21d59d89f207",
+  "blob": "39bb53386ce9cefbb0b4024a016ed5a14800ab7f",
+  "licenseBlob": "a14575e8713e65433f961c7d57ecacd02c5d453b",
+  "link": "https://github.com/mohnish-27/RTL-to-GDS-Synchronous-FIFO-ASIC/blob/88319d51529adafdb46b92fa2f1f21d59d89f207/rtl/fifo_sync.v"
+}

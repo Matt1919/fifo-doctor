@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Inspect seven recorded synchronous FIFO simulations. Compare a failing trace with the accepted patch and an independent test.">
+<title>FIFO Doctor · Trace viewer</title>
+<link rel="stylesheet" href="viewer.css">
+<script defer src="trace-data.js"></script>
+<script defer src="viewer.js"></script>
+</head>
+<body>
+<header><div class="shell flex">
+<a class="brand" href="./"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#49e5b2"/><path d="M5 21h5V11h7v10h6V11h4" stroke="#0e2736" stroke-width="2.8" fill="none"/></svg>FIFO Doctor <small>v1.0</small></a>
+<nav><button id="lang">中文</button><a href="https://github.com/Matt1919/fifo-doctor" target="_blank" rel="noopener">GitHub ↗</a></nav>
+</div></header>
+<main class="shell">
+<div class="flex title"><div><div class="eyebrow" id="kicker"></div><h1 id="name"></h1></div><label><span class="sr" id="selLabel"></span><select id="case"></select></label></div>
+<p id="explain"></p>
+<section class="stats" id="stats"></section>
+<section id="trace">
+  <div class="flex tracehead"><div class="module" id="module"></div><div id="stages"></div></div>
+  <div id="chart"></div>
+  <div class="scrub"><button id="prev" aria-label="Previous cycle">‹</button><input type="range" id="seek" aria-label="Cycle" min="0" max="780" value="29"><button id="next" aria-label="Next cycle">›</button><button id="reset"></button></div>
+  <div class="flex cursor"><b id="readout" aria-live="polite"></b><span id="mismatch"></span></div>
+</section>
+<div class="lower">
+<section class="panel"><div class="flex"><h2 id="resultHead"></h2><span id="status"></span></div><div id="detail"></div></section>
+<section class="panel"><h2 id="checkHead"></h2><div id="checks"></div></section>
+</div>
+<div class="flex last"><p id="info"></p><div class="buttons"><a id="download" class="btn" download></a><a class="btn primary" id="local" href="https://github.com/Matt1919/fifo-doctor/releases/tag/v1.0.0"></a></div></div>
+</main>
+<footer class="shell flex"><span id="credit"></span><a href="https://github.com/Matt1919/fifo-doctor/blob/main/BENCHMARK.md" id="methods"></a></footer>
+</body></html>

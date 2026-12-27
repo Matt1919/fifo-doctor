@@ -1,0 +1,467 @@
+[
+  {
+    "index": 1,
+    "sha256": "960e2493c402429e57c98f4a6a5cfbc9f455ace2437b4890a0a3730030037366",
+    "config": {
+      "pins": {
+        "clk": "clk",
+        "rst": "rst",
+        "we": "wr_en",
+        "re": "rd_en",
+        "din": "data_in",
+        "dout": "data_out",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 8,
+      "low": false,
+      "mode": "registered",
+      "exchange": false
+    },
+    "contract": {
+      "pins": {
+        "clk": "clk",
+        "rst": "rst",
+        "we": "wr_en",
+        "re": "rd_en",
+        "din": "data_in",
+        "dout": "data_out",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 8,
+      "width": 8,
+      "top": "synchronous_fifo",
+      "low": false,
+      "mode": "registered",
+      "exchange": false
+    },
+    "plan": "WWRRIIBBWWRRIIWW",
+    "status": "clean",
+    "cycles": 781,
+    "errors": 0,
+    "first": null,
+    "signal": "",
+    "quality": {
+      "ok": true,
+      "lint": 0,
+      "synth": 0,
+      "width": [
+        [
+          "WIDTHEXPAND",
+          "44"
+        ],
+        [
+          "WIDTHEXPAND",
+          "54"
+        ]
+      ],
+      "cells": 270
+    },
+    "independent": 674
+  },
+  {
+    "index": 2,
+    "sha256": "0793e41ff09a7df8c0de7975d878fd1bea1cbe6f6df506d57fea1ff0a2e40d83",
+    "config": {
+      "pins": {
+        "clk": "clk",
+        "rst": "rstn",
+        "we": "wr_en",
+        "re": "rd_en",
+        "din": "din",
+        "dout": "dout",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 8,
+      "low": true,
+      "mode": "registered",
+      "exchange": false
+    },
+    "contract": {
+      "pins": {
+        "clk": "clk",
+        "rst": "rstn",
+        "we": "wr_en",
+        "re": "rd_en",
+        "din": "din",
+        "dout": "dout",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 8,
+      "width": 16,
+      "top": "sync_fifo",
+      "low": true,
+      "mode": "registered",
+      "exchange": false
+    },
+    "plan": "WWRRIIBBWWRRRIIB",
+    "status": "diagnosis",
+    "cycles": 781,
+    "errors": 231,
+    "first": 7,
+    "signal": "empty",
+    "quality": {
+      "ok": true,
+      "lint": 0,
+      "synth": 0,
+      "width": [],
+      "cells": 444
+    },
+    "independent": null
+  },
+  {
+    "index": 3,
+    "sha256": "645623f02c5e43ad09508cbecd9f209e94dd16ae941054b8c04e99fb33bc772a",
+    "config": {
+      "pins": {
+        "clk": "clk",
+        "rst": "reset",
+        "we": "w_enb",
+        "re": "r_enb",
+        "din": "din",
+        "dout": "dout",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 8,
+      "low": false,
+      "mode": "registered",
+      "exchange": false
+    },
+    "contract": {
+      "pins": {
+        "clk": "clk",
+        "rst": "reset",
+        "we": "w_enb",
+        "re": "r_enb",
+        "din": "din",
+        "dout": "dout",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 8,
+      "width": 16,
+      "top": "sync_fifo",
+      "low": false,
+      "mode": "registered",
+      "exchange": false
+    },
+    "plan": "WWRRIIBBWWRRRIIB",
+    "status": "clean",
+    "cycles": 781,
+    "errors": 0,
+    "first": null,
+    "signal": "",
+    "quality": {
+      "ok": true,
+      "lint": 0,
+      "synth": 0,
+      "width": [
+        [
+          "WIDTHTRUNC",
+          "34"
+        ],
+        [
+          "WIDTHTRUNC",
+          "40"
+        ]
+      ],
+      "cells": 451
+    },
+    "independent": 674
+  },
+  {
+    "index": 4,
+    "sha256": "2c636be764737d6c38b3ed38732417493fa1057e61edcbaae639a46052b9344b",
+    "config": {
+      "pins": {
+        "clk": "clk",
+        "rst": "rst",
+        "we": "wr_en",
+        "re": "rd_en",
+        "din": "din",
+        "dout": "dout",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 8,
+      "low": false,
+      "mode": "registered",
+      "exchange": true
+    },
+    "contract": {
+      "pins": {
+        "clk": "clk",
+        "rst": "rst",
+        "we": "wr_en",
+        "re": "rd_en",
+        "din": "din",
+        "dout": "dout",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 8,
+      "width": 8,
+      "top": "fifo_sync",
+      "low": false,
+      "mode": "registered",
+      "exchange": true
+    },
+    "plan": "WWRRIIBBWWRRIIWW",
+    "status": "clean",
+    "cycles": 781,
+    "errors": 0,
+    "first": null,
+    "signal": "",
+    "quality": {
+      "ok": true,
+      "lint": 0,
+      "synth": 0,
+      "width": [
+        [
+          "WIDTHEXPAND",
+          "53"
+        ],
+        [
+          "WIDTHEXPAND",
+          "66"
+        ]
+      ],
+      "cells": 236
+    },
+    "independent": 674
+  },
+  {
+    "index": 5,
+    "sha256": "48943b405b154bf2bc4258f196364c492960fcf4ac4abd90adec6bf7c92ff7d3",
+    "config": {
+      "pins": {
+        "clk": "clk",
+        "rst": "rst",
+        "we": "wr_en",
+        "re": "rd_en",
+        "din": "din",
+        "dout": "dout",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 8,
+      "low": false,
+      "mode": "registered",
+      "exchange": false
+    },
+    "contract": {
+      "pins": {
+        "clk": "clk",
+        "rst": "rst",
+        "we": "wr_en",
+        "re": "rd_en",
+        "din": "din",
+        "dout": "dout",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 8,
+      "width": 8,
+      "top": "fifo",
+      "low": false,
+      "mode": "registered",
+      "exchange": false
+    },
+    "plan": "WWRRIIBBWWRRIIWW",
+    "status": "diagnosis",
+    "cycles": 781,
+    "errors": 160,
+    "first": 7,
+    "signal": "empty",
+    "quality": {
+      "ok": true,
+      "lint": 0,
+      "synth": 0,
+      "width": [],
+      "cells": 226
+    },
+    "independent": null
+  },
+  {
+    "index": 6,
+    "sha256": "8882d48eaa01921dd7ba371bd78355070bfc20bb1c23320c879b20a3093233f6",
+    "config": {
+      "pins": {
+        "clk": "clk",
+        "rst": "rst_n",
+        "we": "w_en",
+        "re": "r_en",
+        "din": "data_in",
+        "dout": "data_out",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 7,
+      "low": true,
+      "mode": "registered",
+      "exchange": false
+    },
+    "contract": {
+      "pins": {
+        "clk": "clk",
+        "rst": "rst_n",
+        "we": "w_en",
+        "re": "r_en",
+        "din": "data_in",
+        "dout": "data_out",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 7,
+      "width": 8,
+      "top": "synchronous_fifo",
+      "low": true,
+      "mode": "registered",
+      "exchange": false
+    },
+    "plan": "WWRRIWWIWWIWWIWW",
+    "status": "inconclusive",
+    "cycles": 719,
+    "errors": 0,
+    "first": null,
+    "signal": "",
+    "quality": {
+      "ok": false,
+      "lint": 0,
+      "synth": 0,
+      "width": [],
+      "cells": 0,
+      "reasons": [
+        "综合结果没有有效逻辑单元",
+        "检测到同一信号有多个驱动源"
+      ]
+    },
+    "independent": null
+  },
+  {
+    "index": 7,
+    "sha256": "b6b675c23a3cfb25f944dd364a55e1f7badc01c9909c41a49805f24cbd403cde",
+    "config": {
+      "pins": {
+        "clk": "clk",
+        "rst": "reset",
+        "we": "wr_en",
+        "re": "rd_en",
+        "din": "din",
+        "dout": "dout",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 16,
+      "low": false,
+      "mode": "registered",
+      "exchange": false
+    },
+    "contract": {
+      "pins": {
+        "clk": "clk",
+        "rst": "reset",
+        "we": "wr_en",
+        "re": "rd_en",
+        "din": "din",
+        "dout": "dout",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 16,
+      "width": 8,
+      "top": "fifo",
+      "low": false,
+      "mode": "registered",
+      "exchange": false
+    },
+    "plan": "WWRRIWWRRRIWWRRB",
+    "status": "diagnosis",
+    "cycles": 1277,
+    "errors": 248,
+    "first": 97,
+    "signal": "data",
+    "quality": {
+      "ok": true,
+      "lint": 0,
+      "synth": 0,
+      "width": [
+        [
+          "WIDTHEXPAND",
+          "25"
+        ],
+        [
+          "WIDTHTRUNC",
+          "33"
+        ]
+      ],
+      "cells": 433
+    },
+    "independent": null
+  },
+  {
+    "index": 8,
+    "sha256": "6b14de4e680f13b649b9188a8d5f95ef2bb9e313754f7d2164213a29cca6f4b6",
+    "config": {
+      "pins": {
+        "clk": "clk",
+        "rst": "rst",
+        "we": "wr_en",
+        "re": "rd_en",
+        "din": "din",
+        "dout": "dout",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 8,
+      "low": false,
+      "mode": "registered",
+      "exchange": false
+    },
+    "contract": {
+      "pins": {
+        "clk": "clk",
+        "rst": "rst",
+        "we": "wr_en",
+        "re": "rd_en",
+        "din": "din",
+        "dout": "dout",
+        "full": "full",
+        "empty": "empty"
+      },
+      "depth": 8,
+      "width": 8,
+      "top": "sync_fifo",
+      "low": false,
+      "mode": "registered",
+      "exchange": false
+    },
+    "plan": "WWRRIIBBWWRRIIWW",
+    "status": "diagnosis",
+    "cycles": 781,
+    "errors": 59,
+    "first": 58,
+    "signal": "data",
+    "quality": {
+      "ok": true,
+      "lint": 0,
+      "synth": 0,
+      "width": [
+        [
+          "WIDTHTRUNC",
+          "35"
+        ],
+        [
+          "WIDTHTRUNC",
+          "41"
+        ]
+      ],
+      "cells": 228
+    },
+    "independent": null
+  }
+]

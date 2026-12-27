@@ -1,0 +1,22 @@
+[
+  {
+    "key": "7",
+    "kind": "raw",
+    "status": "diagnosis",
+    "origin": "",
+    "first": 97,
+    "errors": 248,
+    "cycles": 1277,
+    "firstSignal": "data"
+  },
+  {
+    "key": "8",
+    "kind": "raw",
+    "status": "diagnosis",
+    "origin": "",
+    "first": 58,
+    "errors": 59,
+    "cycles": 781,
+    "firstSignal": "data"
+  }
+]

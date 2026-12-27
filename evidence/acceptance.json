@@ -1,0 +1,92 @@
+[
+  {
+    "name": "queue",
+    "expected": "clean",
+    "status": "clean",
+    "orig": "input",
+    "first": null,
+    "errors": 0,
+    "independent": 0,
+    "public": 762
+  },
+  {
+    "name": "skip",
+    "expected": "repaired",
+    "status": "repaired",
+    "orig": "rule",
+    "first": 29,
+    "errors": 129,
+    "independent": 0,
+    "public": 762
+  },
+  {
+    "name": "head",
+    "expected": "clean",
+    "status": "clean",
+    "orig": "input",
+    "first": null,
+    "errors": 0,
+    "independent": 0,
+    "public": 576
+  },
+  {
+    "name": "swap",
+    "expected": "clean",
+    "status": "clean",
+    "orig": "input",
+    "first": null,
+    "errors": 0,
+    "independent": 0,
+    "public": 762
+  },
+  {
+    "name": "reverse",
+    "expected": "repaired",
+    "status": "repaired",
+    "orig": "rule",
+    "first": 29,
+    "errors": 114,
+    "independent": 0,
+    "public": 762
+  },
+  {
+    "name": "lost",
+    "expected": "diagnosis",
+    "status": "diagnosis",
+    "orig": "",
+    "first": 8,
+    "errors": 156,
+    "independent": null,
+    "public": 762
+  },
+  {
+    "name": "count",
+    "expected": "repaired",
+    "status": "repaired",
+    "orig": "rule",
+    "first": 8,
+    "errors": 360,
+    "independent": 0,
+    "public": 762
+  },
+  {
+    "name": "wrong_limit",
+    "expected": "repaired",
+    "status": "repaired",
+    "orig": "rule",
+    "first": 23,
+    "errors": 26,
+    "independent": 0,
+    "public": 762
+  },
+  {
+    "name": "wide",
+    "expected": "clean",
+    "status": "clean",
+    "orig": "input",
+    "first": null,
+    "errors": 0,
+    "independent": 0,
+    "public": 762
+  }
+]

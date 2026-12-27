@@ -1,0 +1,11 @@
+--- a/original.sv
++++ b/original.sv
+@@ -26,7 +26,7 @@
+             end
+             if (pop) begin
+                 dout <= data[rptr];
+-                rptr <= rptr + 2;
++                rptr <= rptr + 1;
+             end
+             case ({push,pop})
+                 2'b10: count <= count + 1;

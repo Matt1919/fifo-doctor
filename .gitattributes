@@ -1,0 +1,5 @@
+* -text
+*.zip binary
+*.png binary
+fixtures/** linguist-vendored=true
+docs/trace-data.js linguist-generated=true
